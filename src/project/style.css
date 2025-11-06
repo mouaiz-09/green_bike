@@ -1,0 +1,84 @@
+:root {
+    --green-main: #7AC143;
+    --green-dark: #4B6B2C;
+    --gray-dark: #4A4A4A;
+    --gray-light: #EAEAEA;
+    --white: #FFFFFF;
+    --yellow-green: #06580a;
+  }
+  
+  body {
+    background-color: #e6dedeFF ;
+    color: var(--gray-dark);
+    font-family: 'Tajawal', sans-serif;
+    height: 300vh;
+  }
+  
+  header {
+    background-color: var(--green-dark);
+  }
+  
+  button {
+    background-color: var(--green-main);
+    color: var(--white);
+  }
+  
+  button:hover {
+    background-color: var(--yellow-green);
+  }
+  
+  /*NavBar*/
+  .CoverNavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .NavBarContainer{
+    width: 100% ;
+    background-color: whitesmoke;
+    margin-top: 5px;
+    border-radius: 15px;
+    position: fixed;
+    top: 5px;
+ 
+  }
+  .NavBar{
+  
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 100%;
+
+  }
+  .LogoCover{
+  
+    flex: 1;
+  }
+  .Links{
+   
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    & a{
+      transition: all 0.5s ease-in-out;
+    }
+  }
+  @media  (max-width:750px) {
+    .Links  a{
+      display: none !important;
+    }
+    .Links{
+      
+      justify-content: end;
+    }
+    
+  }
+  .Links a:hover{
+     letter-spacing: 1.5px;
+  }
+  .Avatar{
+    padding: 5px;
+
+  }
