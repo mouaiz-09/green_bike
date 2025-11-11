@@ -1,17 +1,24 @@
 :root {
     --green-main: #7AC143;
+    --backgound-logo : #90c025;
     --green-dark: #4B6B2C;
     --gray-dark: #4A4A4A;
     --gray-light: #EAEAEA;
     --white: #FFFFFF;
     --yellow-green: #06580a;
   }
+  @import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap');
   
   body {
     background-color: #e6dedeFF ;
     color: var(--gray-dark);
     font-family: 'Tajawal', sans-serif;
     height: 300vh;
+
+     font-family: "El Messiri", sans-serif  !important;
+  font-optical-sizing: auto;
+  font-weight:auto ;
+  font-style: normal;
   }
   
   header {
@@ -82,3 +89,101 @@
     padding: 5px;
 
   }
+
+
+  /*Hero */
+  .BodyContainer{
+    background-color: rgb(255, 248, 248) !important;
+     height: 80%;
+     margin-top: 80px;
+     border-radius: 18px ;
+     padding: 20px 5px  !important;
+  }
+  .Hero {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+  direction:rtl ;
+  gap: 0px ;
+  }
+  .TitelLogo{
+    flex:  5 !important;
+    padding: 10px;
+    border-radius: 18px !important;
+  }
+  .LogoHero{
+    width: 100%;
+    border-radius: 15px !important;
+  }
+  .TitelHero{
+    flex:7 !important;
+    margin-bottom: 30px !important;
+   
+   
+  }
+  .HeroTitel{
+    font-size: 75px ;
+    color: black; 
+    margin-bottom: 2px;
+  }
+  .HeroTitel02{
+    margin-right:  270px;
+    font-size: 55px ;
+    color: #90c025;
+  }
+       
+.BtnCoveer{
+  margin-top: 70px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.BtnCat
+{
+  font-family: "El Messiri", sans-serif  !important;
+  font-optical-sizing: auto;
+  font-weight:auto ;
+  font-style: normal;
+
+}
+.Hero{
+ width: 100%;
+}
+
+/*Aboutus*/
+.About-usCover{
+  padding: 10px;
+  margin-top: 30px;
+}
+.About-us{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ gap: 10px;
+}
+.aboutText{
+  text-align: center;
+}
+.AboutTitel{
+  font-weight: 900 !important;
+  color: black;
+  font-size: 50px;
+}
+.AboutPh{
+  font-size: 25px;
+}
+.Alkiame{
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  width: 80%;
+  margin-top: 10px;
+
+}
+.Alkiame div{
+  grid: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

@@ -1,9 +1,10 @@
 /*----------------mui--------------------*/
-import Container from "@mui/material/Container";
-
-/*----------------mui--------------------*/
-import NavBar from "./compontes/NavBar";
+import Container from "@mui/material/Container" ;
 import "./style.css";
+/*----------------compontes--------------------*/
+import NavBar from "./compontes/NavBar";
+import Hero from "./compontes/Hero";
+import About from "./compontes/About-us";
 
 export default function app() {
   return (
@@ -14,7 +15,12 @@ export default function app() {
         <NavBar />
       </Container>
        </Container>
-      <Container maxWidth="md" className="BodyContainer"></Container>
+      <Container maxWidth="lg" className="BodyContainer">
+        <Hero />
+        <About/>
+        
+
+      </Container>
     </Container>
   );
 }
