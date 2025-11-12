@@ -16,7 +16,7 @@ export default function NavBar(params) {
         />
       </div>
       <div className="Links">
-        <a href="/">Home</a>
+        <a href="#dz">Home</a>
         <a href="/">About</a>
         <a href="/">activities</a>
         <a href="/">Contact</a>

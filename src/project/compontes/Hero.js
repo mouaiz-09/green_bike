@@ -2,7 +2,7 @@ import { Button } from "@mui/material";
 import logo from "../photo/logo.jpg";
 export default function Hero() {
   return (
-    <div className="Hero">
+    <div className="Hero" id="dz">
       <div className="TitelLogo">
         <img alt="Logo" src={logo} className="LogoHero" />
       </div>
