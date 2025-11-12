@@ -13,7 +13,7 @@ import clean from "../photo/cleanEnvairment.jpg";
 export default function Activity(params) {
   return (
     <div className="ActivityCover">
-      <div className="Activity">
+      <div className="Activity" id="activites">
         <div className="ActivityText">
           <h1 className="AboutTitel">أنشطتنا</h1>
         </div>
@@ -44,7 +44,7 @@ export default function Activity(params) {
 /*Card Compontes */
 export function ActionAreaCard({ img, Titel, ph }) {
   return (
-    <Card>
+    <Card >
       <CardActionArea className="DZA">
         <CardMedia component="img" height="140" image={img} alt={Titel} />
         <CardContent className="DZ">

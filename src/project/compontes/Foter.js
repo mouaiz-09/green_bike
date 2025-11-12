@@ -16,9 +16,9 @@ export default function Foter(params) {
         </div>
 
         <div className="Dev">
-          <h1>
-            <a href="https://linktr.ee/ABDELMOUAIZ">by Abd Elmouaiz</a>
-          </h1>
+          <h5>
+            <a href="https://linktr.ee/ABDELMOUAIZ">by: Abd Elmouaiz</a>
+          </h5>
         </div>
       </div>
     </div>

@@ -9,7 +9,7 @@ import { Divider } from "@mui/material";
 export default function About(params) {
   return (
     <div className="About-usCover">
-      <div className="About-us">
+      <div className="About-us"  id="about">
         <div className="aboutText">
           <h1 className="AboutTitel">شكون حنا??</h1>
           <p className="AboutPh">

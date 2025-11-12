@@ -12,7 +12,7 @@ import TikTok from "../photo/TikTok.png"
 export default function Countact(params) {
   return (
     <div className="CounatacCover">
-      <div className="Counatct">
+      <div className="Counatct" id="us">
         <div className="Titel">
           <h1 className="AboutTitel">تواصل معنا</h1>
         </div>

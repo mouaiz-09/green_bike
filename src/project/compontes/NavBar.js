@@ -1,7 +1,7 @@
 /*-------Mui-------------------*/
 import Avatar from "@mui/material/Avatar";
 import Button from "@mui/material/Button";
-
+import { WhatsApp } from "@mui/icons-material";
 /*-------Mui-------------------*/
 import logo from "../photo/logo.jpg";
 export default function NavBar(params) {
@@ -16,12 +16,12 @@ export default function NavBar(params) {
         />
       </div>
       <div className="Links">
-        <a href="#dz">Home</a>
-        <a href="/">About</a>
-        <a href="/">activities</a>
-        <a href="/">Contact</a>
+        <a href="#Hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#activites">activities</a>
+        <a href="#us">Contact</a>
         <Button variant="contained" color="success">
-          menu 
+          <WhatsApp />
         </Button>
       </div>
     </div>

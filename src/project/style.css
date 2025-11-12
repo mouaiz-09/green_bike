@@ -52,7 +52,7 @@
    
   }
   .NavBarContainer{
-    width: 100% ;
+   
     background-color: whitesmoke;
     margin-top: 5px;
     border-radius: 15px;
@@ -69,6 +69,8 @@
     width: 100%;
 
   }
+
+
   .LogoCover{
   
     flex: 1;
@@ -88,8 +90,13 @@
       display: none !important;
     }
     .Links{
-      
       justify-content: end;
+    }
+    .NavBarContainer{
+       width: 80% !important;
+      position: fixed !important;
+        top: 5px;
+        z-index: 2;
     }
     
   }
@@ -151,14 +158,29 @@
 }
 .BtnCat
 {
+  
   font-family: "El Messiri", sans-serif  !important;
   font-optical-sizing: auto;
   font-weight:auto ;
   font-style: normal;
-
+    & a{
+      color: whitesmoke !important;
+    }
 }
 .Hero{
  width: 100%;
+}
+@media (max-width:750px) {
+    .HeroTitel{
+    font-size: 40px !important;
+  }
+  .HeroTitel02{
+    font-size: 25px !important;
+    margin-right: 180px !important;
+  }
+  .Hero{
+    flex-direction: column !important;
+  }
 }
 
 /*Aboutus*/
@@ -198,6 +220,14 @@
   align-items: center;
   flex-direction: column;
 }
+@media   (max-width:750px) {
+  .AboutPh{
+    font-size: large !important;
+  }
+  .Alkiame{
+    width: 100% !important;
+  }
+}
 
 /*Activity*/
 .ActivityCover{
@@ -219,6 +249,7 @@
   gap: 10px ;
   
 }
+
 .CardTitel ,  .CardPh
  {
   font-family: "El Messiri", sans-serif !important;
@@ -230,6 +261,13 @@
   color: whitesmoke !important;
      background-color:var(--backgound-logo) !important;
      
+ }
+ @media (max-width:750px) {
+  .ActivityCards{
+    grid-template-columns: auto auto !important;
+    
+  }
+ 
  }
 
  /*Countact us*/
@@ -285,10 +323,20 @@
 
   color: var(--green-dark)   !important;
 }
-.Dev h1 a{
+.Dev h5 a{
   color: #425e27 !important;
   transition: 0.5s ease-in-out;
+  text-shadow: 0px 0px 10px black;
 }
-.Dev h1 a:hover{
+.Dev  a:hover{
  letter-spacing: 1.5px;
+}
+
+@media (max-width:750px) {
+  
+  .Foter{
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
 }
